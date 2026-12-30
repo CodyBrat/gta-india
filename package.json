@@ -35,7 +35,8 @@
     "clipper-lib": "^6.4.2",
     "earcut": "^3.3.0",
     "playwright": "^1.66.1",
-    "vite": "^8.4.6"
+    "vite": "^8.4.6",
+    "watlas": "^1.0.1"
   },
   "private": true
 }

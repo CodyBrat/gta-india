@@ -1,3 +1,5 @@
 node_modules
 dist
 .DS_Store
+# third-party car model: its licence could not be confirmed, so it stays on this computer
+public/assets/cars/
